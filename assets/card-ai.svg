@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="312" viewBox="0 0 560 312" role="img" aria-label="AI in everyday teamwork. Shared agents, skills and prompts, AI review on every pull request, RAG project docs and MCP tool calling.">
+<title>AI in everyday teamwork. Shared agents, skills and prompts, AI review on every pull request, RAG project docs and MCP tool calling.</title>
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+  .rm-hide { display: none; }
+  .rm-show { opacity: 1 !important; }
+}
+</style>
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1.1" fill="#334155" opacity="0.55"/>
+  </pattern>
+  <radialGradient id="g1" cx="0.85" cy="0.15" r="0.7">
+    <stop offset="0" stop-color="#A78BFA" stop-opacity="0.20"/>
+    <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g2" cx="0.1" cy="1" r="0.7">
+    <stop offset="0" stop-color="#A78BFA" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="panel"><rect width="560" height="312" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#panel)">
+  <rect width="560" height="312" fill="#0B1220"/>
+  <rect width="560" height="312" fill="url(#dots)"/>
+  <rect width="560" height="312" fill="url(#g1)"/>
+  <rect width="560" height="312" fill="url(#g2)"/>
+</g>
+<rect x="0.75" y="0.75" width="558.5" height="310.5" rx="18" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+<rect x="16" y="16" width="528" height="118" rx="12" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B"/>
+<g><rect x="40" y="34" width="220" height="80" rx="10" fill="#0B1220" stroke="#334155"/><text class="mono" x="54" y="54" font-size="11" fill="#94A3B8">pull request #128</text><rect x="54" y="68" width="150" height="6" rx="3" fill="#34D399" opacity="0.55"/><rect x="54" y="80" width="120" height="6" rx="3" fill="#34D399" opacity="0.55"/><rect x="54" y="92" width="170" height="6" rx="3" fill="#F472B6" opacity="0.55"/><rect x="54" y="104" width="100" height="6" rx="3" fill="#34D399" opacity="0.55"/><rect x="44" y="64" width="212" height="12" rx="3" fill="#A78BFA" opacity="0"><animate attributeName="y" values="64;76;88;100;64" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.25;0.25;0.25;0" dur="3.2s" repeatCount="indefinite"/></rect><path d="M 270 74 L 320 74" stroke="#A78BFA" stroke-width="2" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" values="16;0" dur="0.8s" repeatCount="indefinite"/></path><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.00;0.08;0.92;1" dur="5s" repeatCount="indefinite"/><rect x="330" y="36" width="186" height="22" rx="11" fill="#A78BFA" fill-opacity="0.15" stroke="#A78BFA" stroke-opacity="0.6"/><text class="mono" x="344" y="51" font-size="11" fill="#E2E8F0">AI review: 1 suggestion</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.25;0.33;0.92;1" dur="5s" repeatCount="indefinite"/><rect x="330" y="64" width="186" height="22" rx="11" fill="#34D399" fill-opacity="0.15" stroke="#34D399" stroke-opacity="0.6"/><text class="mono" x="344" y="79" font-size="11" fill="#E2E8F0">Tests pass</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.50;0.58;0.92;1" dur="5s" repeatCount="indefinite"/><rect x="330" y="92" width="186" height="22" rx="11" fill="#38BDF8" fill-opacity="0.15" stroke="#38BDF8" stroke-opacity="0.6"/><text class="mono" x="344" y="107" font-size="11" fill="#E2E8F0">Docs found via RAG</text></g></g>
+<text class="mono" x="28" y="162" font-size="12" fill="#A78BFA" letter-spacing="1.5">AI-ASSISTED DEVELOPMENT</text>
+<text x="28" y="190" font-size="20" font-weight="700" fill="#E2E8F0">AI in everyday teamwork</text>
+<text x="28" y="216" font-size="15.5" fill="#94A3B8">Shared agents, skills and prompts, AI review on every</text><text x="28" y="238" font-size="15.5" fill="#94A3B8">pull request, RAG project docs and MCP tool calling.</text>
+<rect x="28" y="266" width="105.6" height="26" rx="13" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.45"/><text class="mono" x="80.8" y="283.5" font-size="12.5" fill="#E2E8F0" text-anchor="middle">Claude Code</text><rect x="141.6" y="266" width="75.19999999999999" height="26" rx="13" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.45"/><text class="mono" x="179.2" y="283.5" font-size="12.5" fill="#E2E8F0" text-anchor="middle">Copilot</text><rect x="224.79999999999998" y="266" width="44.8" height="26" rx="13" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.45"/><text class="mono" x="247.2" y="283.5" font-size="12.5" fill="#E2E8F0" text-anchor="middle">RAG</text><rect x="277.59999999999997" y="266" width="44.8" height="26" rx="13" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.45"/><text class="mono" x="299.99999999999994" y="283.5" font-size="12.5" fill="#E2E8F0" text-anchor="middle">MCP</text>
+</svg>

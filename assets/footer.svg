@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Hiring for a senior full-stack or AI-assisted role? Let&#x27;s talk.">
+<title>Hiring for a senior full-stack or AI-assisted role? Let&#x27;s talk.</title>
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+  .rm-hide { display: none; }
+  .rm-show { opacity: 1 !important; }
+}
+</style>
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1.1" fill="#334155" opacity="0.55"/>
+  </pattern>
+  <radialGradient id="g1" cx="0.85" cy="0.15" r="0.7">
+    <stop offset="0" stop-color="#38BDF8" stop-opacity="0.20"/>
+    <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g2" cx="0.1" cy="1" r="0.7">
+    <stop offset="0" stop-color="#A78BFA" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="panel"><rect width="1200" height="150" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#panel)">
+  <rect width="1200" height="150" fill="#0B1220"/>
+  <rect width="1200" height="150" fill="url(#dots)"/>
+  <rect width="1200" height="150" fill="url(#g1)"/>
+  <rect width="1200" height="150" fill="url(#g2)"/>
+</g>
+<rect x="0.75" y="0.75" width="1198.5" height="148.5" rx="18" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="600" y="62" font-size="26" font-weight="800" fill="#E2E8F0" text-anchor="middle">Hiring for a senior full-stack or AI-assisted role?</text><text x="600" y="96" font-size="17" fill="#94A3B8" text-anchor="middle">Let's talk. The buttons below go to LinkedIn and my portfolio.</text><circle cx="560" cy="124" r="4" fill="#38BDF8"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.5s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="580" cy="124" r="4" fill="#A78BFA"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.5s" begin="0.2s" repeatCount="indefinite"/></circle><circle cx="600" cy="124" r="4" fill="#34D399"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.5s" begin="0.4s" repeatCount="indefinite"/></circle><circle cx="620" cy="124" r="4" fill="#FBBF24"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.5s" begin="0.6000000000000001s" repeatCount="indefinite"/></circle><circle cx="640" cy="124" r="4" fill="#F472B6"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.5s" begin="0.8s" repeatCount="indefinite"/></circle>
+</svg>

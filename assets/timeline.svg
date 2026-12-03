@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="Career: Pagoda Labs 2018, Neosoftware 2019, Optimum Futurist 2021, CloudTech 2024, Proshore 2024 to now">
+<title>Career: Pagoda Labs 2018, Neosoftware 2019, Optimum Futurist 2021, CloudTech 2024, Proshore 2024 to now</title>
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+.draw { stroke-dasharray: 1; animation: draw 2.2s ease-out .2s both; }
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.pop { animation: pop .5s ease-out both; }
+.fadein { animation: fi 1.5s ease-out .6s both; }
+@keyframes fi { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pop { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+  .rm-hide { display: none; }
+  .rm-show { opacity: 1 !important; }
+}
+</style>
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1.1" fill="#334155" opacity="0.55"/>
+  </pattern>
+  <radialGradient id="g1" cx="0.85" cy="0.15" r="0.7">
+    <stop offset="0" stop-color="#38BDF8" stop-opacity="0.20"/>
+    <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g2" cx="0.1" cy="1" r="0.7">
+    <stop offset="0" stop-color="#A78BFA" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="panel"><rect width="1200" height="430" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#panel)">
+  <rect width="1200" height="430" fill="#0B1220"/>
+  <rect width="1200" height="430" fill="url(#dots)"/>
+  <rect width="1200" height="430" fill="url(#g1)"/>
+  <rect width="1200" height="430" fill="url(#g2)"/>
+</g>
+<rect x="0.75" y="0.75" width="1198.5" height="428.5" rx="18" fill="none" stroke="#334155" stroke-width="1.5"/>
+<defs><linearGradient id="tl" x1="0" x2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/></linearGradient><linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38BDF8" stop-opacity="0.16"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient></defs><text class="mono" x="60" y="48" font-size="13" fill="#64748B">// career.log  ·  8 years, one step up at a time</text><text class="mono" x="1140" y="48" font-size="12.5" fill="#94A3B8" text-anchor="end">+ project supervisor, Islington College, 2024 – 2026</text><path d="M 70 282 L 290 238 L 510 190 L 730 140 L 950 92 L 1200 68 L 1200 430 L 70 430 Z" fill="url(#ar)" class="fadein"/><path d="M 70 282 L 290 238 L 510 190 L 730 140 L 950 92" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round"/><path d="M 950 92 L 1160 72" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="2.5" stroke-dasharray="3 7" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="20;0" dur="1.2s" repeatCount="indefinite"/></path><path d="M 70 282 L 290 238 L 510 190 L 730 140 L 950 92" fill="none" stroke="url(#tl)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" class="draw" pathLength="1"/><g class="pop" style="animation-delay:0.30s"><circle cx="70" cy="282" r="9" fill="#0B1220" stroke="#64748B" stroke-width="3"/><circle cx="70" cy="282" r="3.5" fill="#64748B"/><text class="mono" x="64" y="318" font-size="13" fill="#64748B" font-weight="700">2018</text><text x="64" y="342" font-size="18" font-weight="700" fill="#E2E8F0">Pagoda Labs</text><text x="64" y="362" font-size="13" fill="#94A3B8">PHP Web Developer</text><text x="64" y="386" font-size="13" fill="#E2E8F0" opacity="0.8">▸ Social media dashboard</text><text x="64" y="404" font-size="13" fill="#E2E8F0" opacity="0.8">  on the Facebook Graph API</text></g><g class="pop" style="animation-delay:0.70s"><circle cx="290" cy="238" r="9" fill="#0B1220" stroke="#FBBF24" stroke-width="3"/><circle cx="290" cy="238" r="3.5" fill="#FBBF24"/><text class="mono" x="284" y="274" font-size="13" fill="#FBBF24" font-weight="700">2019</text><text x="284" y="298" font-size="18" font-weight="700" fill="#E2E8F0">Neosoftware</text><text x="284" y="318" font-size="13" fill="#94A3B8">PHP Web Developer</text><text x="284" y="342" font-size="13" fill="#E2E8F0" opacity="0.8">▸ National vehicle registration</text><text x="284" y="360" font-size="13" fill="#E2E8F0" opacity="0.8">  used-car valuation engine</text></g><g class="pop" style="animation-delay:1.10s"><circle cx="510" cy="190" r="9" fill="#0B1220" stroke="#34D399" stroke-width="3"/><circle cx="510" cy="190" r="3.5" fill="#34D399"/><text class="mono" x="504" y="226" font-size="13" fill="#34D399" font-weight="700">2021</text><text x="504" y="250" font-size="18" font-weight="700" fill="#E2E8F0">Optimum Futurist</text><text x="504" y="270" font-size="13" fill="#94A3B8">Software Engineer</text><text x="504" y="294" font-size="13" fill="#E2E8F0" opacity="0.8">▸ Marriage365, Gharko Kaam</text><text x="504" y="312" font-size="13" fill="#E2E8F0" opacity="0.8">  CI/CD and coding standards</text></g><g class="pop" style="animation-delay:1.50s"><circle cx="730" cy="140" r="9" fill="#0B1220" stroke="#F472B6" stroke-width="3"/><circle cx="730" cy="140" r="3.5" fill="#F472B6"/><text class="mono" x="724" y="176" font-size="13" fill="#F472B6" font-weight="700">2024</text><text x="724" y="200" font-size="18" font-weight="700" fill="#E2E8F0">CloudTech</text><text x="724" y="220" font-size="13" fill="#94A3B8">Senior Software Engineer</text><text x="724" y="244" font-size="13" fill="#E2E8F0" opacity="0.8">▸ Led Athletic Earners, a</text><text x="724" y="262" font-size="13" fill="#E2E8F0" opacity="0.8">  video platform from scratch</text></g><g class="pop" style="animation-delay:1.90s"><circle cx="950" cy="92" r="9" fill="#0B1220" stroke="#38BDF8" stroke-width="3"/><circle cx="950" cy="92" r="3.5" fill="#38BDF8"/><text class="mono" x="944" y="128" font-size="13" fill="#38BDF8" font-weight="700">2024 → now</text><text x="944" y="152" font-size="18" font-weight="700" fill="#E2E8F0">Proshore</text><text x="944" y="172" font-size="13" fill="#94A3B8">Senior Software Engineer</text><text x="944" y="196" font-size="13" fill="#E2E8F0" opacity="0.8">▸ Backend lead on Upfront,</text><text x="944" y="214" font-size="13" fill="#E2E8F0" opacity="0.8">  real-time + event pipelines</text></g><circle cx="950" cy="92" r="9" fill="none" stroke="#38BDF8" stroke-width="2" class="rm-hide"><animate attributeName="r" values="9;24" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="1.8s" repeatCount="indefinite"/></circle>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="312" viewBox="0 0 560 312" role="img" aria-label="3x faster deployments. Rebuilt the CI/CD pipeline around Docker builds, so the team ships several times a day instead of waiting.">
+<title>3x faster deployments. Rebuilt the CI/CD pipeline around Docker builds, so the team ships several times a day instead of waiting.</title>
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+  .rm-hide { display: none; }
+  .rm-show { opacity: 1 !important; }
+}
+</style>
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1.1" fill="#334155" opacity="0.55"/>
+  </pattern>
+  <radialGradient id="g1" cx="0.85" cy="0.15" r="0.7">
+    <stop offset="0" stop-color="#34D399" stop-opacity="0.20"/>
+    <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g2" cx="0.1" cy="1" r="0.7">
+    <stop offset="0" stop-color="#34D399" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="panel"><rect width="560" height="312" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#panel)">
+  <rect width="560" height="312" fill="#0B1220"/>
+  <rect width="560" height="312" fill="url(#dots)"/>
+  <rect width="560" height="312" fill="url(#g1)"/>
+  <rect width="560" height="312" fill="url(#g2)"/>
+</g>
+<rect x="0.75" y="0.75" width="558.5" height="310.5" rx="18" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+<rect x="16" y="16" width="528" height="118" rx="12" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B"/>
+<g><text class="mono" x="40" y="54" font-size="12" fill="#94A3B8">before</text><rect x="100" y="40" width="400" height="20" rx="5" fill="#1E293B"/><rect x="100" y="40" width="0" height="20" rx="5" fill="#64748B"><animate attributeName="width" values="0;400;400" keyTimes="0;0.75;1" dur="4s" repeatCount="indefinite"/></rect><text class="mono" x="510" y="54.5" font-size="12" fill="#34D399" font-weight="700"></text><text class="mono" x="40" y="98" font-size="12" fill="#94A3B8">after</text><rect x="100" y="84" width="133" height="20" rx="5" fill="#1E293B"/><rect x="100" y="84" width="0" height="20" rx="5" fill="#34D399"><animate attributeName="width" values="0;133;133" keyTimes="0;0.25;1" dur="4s" repeatCount="indefinite"/></rect><text class="mono" x="243" y="98.5" font-size="12" fill="#34D399" font-weight="700">3x faster</text><text class="mono" x="40" y="124" font-size="10.5" fill="#64748B">docker build → test → deploy   ·   ship several times a day</text></g>
+<text class="mono" x="28" y="162" font-size="12" fill="#34D399" letter-spacing="1.5">DEVOPS</text>
+<text x="28" y="190" font-size="20" font-weight="700" fill="#E2E8F0">3x faster deployments</text>
+<text x="28" y="216" font-size="15.5" fill="#94A3B8">Rebuilt the CI/CD pipeline around Docker builds, so the</text><text x="28" y="238" font-size="15.5" fill="#94A3B8">team ships several times a day instead of waiting.</text>
+<rect x="28" y="266" width="67.6" height="26" rx="13" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.45"/><text class="mono" x="61.8" y="283.5" font-size="12.5" fill="#E2E8F0" text-anchor="middle">Docker</text><rect x="103.6" y="266" width="136.0" height="26" rx="13" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.45"/><text class="mono" x="171.6" y="283.5" font-size="12.5" fill="#E2E8F0" text-anchor="middle">Azure Pipelines</text>
+</svg>

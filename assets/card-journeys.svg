@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="312" viewBox="0 0 560 312" role="img" aria-label="No-code patient journeys. A rules engine where admins set what triggers a message and what happens next. New journeys, no deploy.">
+<title>No-code patient journeys. A rules engine where admins set what triggers a message and what happens next. New journeys, no deploy.</title>
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+  .rm-hide { display: none; }
+  .rm-show { opacity: 1 !important; }
+}
+</style>
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1.1" fill="#334155" opacity="0.55"/>
+  </pattern>
+  <radialGradient id="g1" cx="0.85" cy="0.15" r="0.7">
+    <stop offset="0" stop-color="#38BDF8" stop-opacity="0.20"/>
+    <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g2" cx="0.1" cy="1" r="0.7">
+    <stop offset="0" stop-color="#38BDF8" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="panel"><rect width="560" height="312" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#panel)">
+  <rect width="560" height="312" fill="#0B1220"/>
+  <rect width="560" height="312" fill="url(#dots)"/>
+  <rect width="560" height="312" fill="url(#g1)"/>
+  <rect width="560" height="312" fill="url(#g2)"/>
+</g>
+<rect x="0.75" y="0.75" width="558.5" height="310.5" rx="18" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+<rect x="16" y="16" width="528" height="118" rx="12" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B"/>
+<g><path id="e1" d="M 150 75 C 168 75 168 50 186 50" fill="none" stroke="#334155" stroke-width="2"/><path id="e2" d="M 150 75 C 168 75 168 102 186 102" fill="none" stroke="#334155" stroke-width="2"/><path id="e3" d="M 296 50 L 332 50" fill="none" stroke="#334155" stroke-width="2"/><path id="e4" d="M 296 102 L 332 102" fill="none" stroke="#334155" stroke-width="2"/><rect x="40" y="55" width="110" height="40" rx="8" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.6"/><text x="52" y="72" font-size="13" font-weight="600" fill="#E2E8F0">Trigger</text><text class="mono" x="52" y="87" font-size="10.5" fill="#94A3B8">appointment</text><rect x="186" y="30" width="110" height="40" rx="8" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.6"/><text x="198" y="47" font-size="13" font-weight="600" fill="#E2E8F0">If</text><text class="mono" x="198" y="62" font-size="10.5" fill="#94A3B8">no reply 24h</text><rect x="186" y="82" width="110" height="40" rx="8" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.6"/><text x="198" y="99" font-size="13" font-weight="600" fill="#E2E8F0">Else</text><text class="mono" x="198" y="114" font-size="10.5" fill="#94A3B8">confirmed</text><rect x="332" y="30" width="110" height="40" rx="8" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.6"/><text x="344" y="47" font-size="13" font-weight="600" fill="#E2E8F0">Send SMS</text><text class="mono" x="344" y="62" font-size="10.5" fill="#94A3B8">reminder</text><rect x="332" y="82" width="110" height="40" rx="8" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.6"/><text x="344" y="99" font-size="13" font-weight="600" fill="#E2E8F0">Send email</text><text class="mono" x="344" y="114" font-size="10.5" fill="#94A3B8">prep info</text><circle r="4" fill="#38BDF8" class="rm-hide">
+    <animateMotion dur="1.2s" begin="0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#e1"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.2s" begin="0s" repeatCount="indefinite"/>
+  </circle><circle r="4" fill="#38BDF8" class="rm-hide">
+    <animateMotion dur="1.0s" begin="1.2s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#e3"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.0s" begin="1.2s" repeatCount="indefinite"/>
+  </circle><circle r="4" fill="#34D399" class="rm-hide">
+    <animateMotion dur="1.2s" begin="2.2s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#e2"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.2s" begin="2.2s" repeatCount="indefinite"/>
+  </circle><circle r="4" fill="#34D399" class="rm-hide">
+    <animateMotion dur="1.0s" begin="3.4s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#e4"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.0s" begin="3.4s" repeatCount="indefinite"/>
+  </circle><text class="mono" x="497" y="58" font-size="10.5" fill="#64748B" text-anchor="middle">no code</text><text class="mono" x="497" y="72" font-size="10.5" fill="#64748B" text-anchor="middle">change</text><text x="497" y="100" font-size="22" fill="#34D399" text-anchor="middle">✓</text></g>
+<text class="mono" x="28" y="162" font-size="12" fill="#38BDF8" letter-spacing="1.5">HEALTH CATALYST · UPFRONT</text>
+<text x="28" y="190" font-size="20" font-weight="700" fill="#E2E8F0">No-code patient journeys</text>
+<text x="28" y="216" font-size="15.5" fill="#94A3B8">A rules engine where admins set what triggers a message</text><text x="28" y="238" font-size="15.5" fill="#94A3B8">and what happens next. New journeys, no deploy.</text>
+<rect x="28" y="266" width="75.19999999999999" height="26" rx="13" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text class="mono" x="65.6" y="283.5" font-size="12.5" fill="#E2E8F0" text-anchor="middle">Node.js</text><rect x="111.19999999999999" y="266" width="98.0" height="26" rx="13" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text class="mono" x="160.2" y="283.5" font-size="12.5" fill="#E2E8F0" text-anchor="middle">TypeScript</text><rect x="217.2" y="266" width="60.0" height="26" rx="13" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text class="mono" x="247.2" y="283.5" font-size="12.5" fill="#E2E8F0" text-anchor="middle">MySQL</text>
+</svg>

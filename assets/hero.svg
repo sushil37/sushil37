@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Sushil Shrestha, Senior Full-Stack Engineer in Kathmandu, Nepal">
+<title>Sushil Shrestha, Senior Full-Stack Engineer in Kathmandu, Nepal</title>
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+
+.fade { animation: fade .8s ease-out both; }
+.pop { animation: fade .6s ease-out both; }
+@keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+  .rm-hide { display: none; }
+  .rm-show { opacity: 1 !important; }
+}
+</style>
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1.1" fill="#334155" opacity="0.55"/>
+  </pattern>
+  <radialGradient id="g1" cx="0.85" cy="0.15" r="0.7">
+    <stop offset="0" stop-color="#38BDF8" stop-opacity="0.20"/>
+    <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g2" cx="0.1" cy="1" r="0.7">
+    <stop offset="0" stop-color="#A78BFA" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="panel"><rect width="1200" height="400" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#panel)">
+  <rect width="1200" height="400" fill="#0B1220"/>
+  <rect width="1200" height="400" fill="url(#dots)"/>
+  <rect width="1200" height="400" fill="url(#g1)"/>
+  <rect width="1200" height="400" fill="url(#g2)"/>
+</g>
+<rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="18" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <text class="mono fade" x="60" y="78" font-size="15" fill="#64748B" style="animation-delay:0s">~/sushil37 <tspan fill="#34D399">●</tspan> available for senior roles</text>
+  <text class="fade" x="58" y="150" font-size="60" font-weight="800" fill="#E2E8F0" letter-spacing="-1.5" style="animation-delay:.15s">Sushil Shrestha</text>
+  <text class="fade" x="60" y="196" font-size="26" font-weight="600" fill="url(#role)" style="animation-delay:.3s">Senior Full-Stack Engineer</text>
+  <defs><linearGradient id="role" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
+  <rect x="60" y="226" width="560" height="52" rx="10" fill="#0F172A" stroke="#334155"/>
+  <text class="mono" x="78" y="258" font-size="17" fill="#34D399">❯</text>
+  
+  <clipPath id="type0"><rect x="102" y="241" height="25.5" width="0">
+    <animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.1050;0.2150;0.2425;1.0000" values="0.0;431.8;431.8;0.0;0.0"/>
+  </rect></clipPath>
+  <text class="mono rm-hide" x="102" y="258" font-size="17" fill="#E2E8F0" clip-path="url(#type0)">I build full-stack products in TypeScript.</text>
+  <rect class="rm-hide" x="102" y="243.55" width="9.350000000000001" height="17.85" fill="#E2E8F0" opacity="0">
+    <animate attributeName="x" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.1050;0.2150;0.2425;1.0000" values="102.0;533.8;533.8;102.0;102.0"/>
+    <animate attributeName="opacity" dur="16.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.2500" values="1;0"/>
+  </rect>
+
+  <clipPath id="type1"><rect x="102" y="241" height="25.5" width="0">
+    <animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.2500;0.3550;0.4650;0.4925;1.0000" values="0.0;0.0;472.8;472.8;0.0;0.0"/>
+  </rect></clipPath>
+  <text class="mono rm-hide" x="102" y="258" font-size="17" fill="#E2E8F0" clip-path="url(#type1)">Real-time chat, live updates, event pipelines.</text>
+  <rect class="rm-hide" x="102" y="243.55" width="9.350000000000001" height="17.85" fill="#E2E8F0" opacity="0">
+    <animate attributeName="x" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.2500;0.3550;0.4650;0.4925;1.0000" values="102.0;102.0;574.8;574.8;102.0;102.0"/>
+    <animate attributeName="opacity" dur="16.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.2500;0.5000" values="0;1;0"/>
+  </rect>
+
+  <clipPath id="type2"><rect x="102" y="241" height="25.5" width="0">
+    <animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.5000;0.6050;0.7150;0.7425;1.0000" values="0.0;0.0;431.8;431.8;0.0;0.0"/>
+  </rect></clipPath>
+  <text class="mono rm-hide" x="102" y="258" font-size="17" fill="#E2E8F0" clip-path="url(#type2)">8 years: from government to US healthcare.</text>
+  <rect class="rm-hide" x="102" y="243.55" width="9.350000000000001" height="17.85" fill="#E2E8F0" opacity="0">
+    <animate attributeName="x" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.5000;0.6050;0.7150;0.7425;1.0000" values="102.0;102.0;533.8;533.8;102.0;102.0"/>
+    <animate attributeName="opacity" dur="16.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.5000;0.7500" values="0;1;0"/>
+  </rect>
+
+  <clipPath id="type3"><rect x="102" y="241" height="25.5" width="0">
+    <animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.7500;0.8550;0.9650;0.9925;1.0000" values="0.0;0.0;431.8;431.8;0.0;0.0"/>
+  </rect></clipPath>
+  <text class="mono rm-hide" x="102" y="258" font-size="17" fill="#E2E8F0" clip-path="url(#type3)">MSc in AI. AI-assisted development, daily.</text>
+  <rect class="rm-hide" x="102" y="243.55" width="9.350000000000001" height="17.85" fill="#E2E8F0" opacity="0">
+    <animate attributeName="x" dur="16.0s" repeatCount="indefinite" keyTimes="0.0000;0.7500;0.8550;0.9650;0.9925;1.0000" values="102.0;102.0;533.8;533.8;102.0;102.0"/>
+    <animate attributeName="opacity" dur="16.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.7500" values="0;1"/>
+  </rect>
+<text class="mono rm-show" x="102" y="258" font-size="17" fill="#E2E8F0" opacity="0">I build full-stack products in TypeScript.</text>
+  <g class="fade" style="animation-delay:.5s">
+    <text x="60" y="326" font-size="16" fill="#94A3B8">📍 Kathmandu, Nepal</text>
+    <text x="232" y="326" font-size="16" fill="#94A3B8">⏱ 8 years</text>
+    <text x="344" y="326" font-size="16" fill="#94A3B8">🎓 MSc Artificial Intelligence</text>
+  </g>
+  <text class="mono" x="700" y="52" font-size="12" fill="#64748B">// the kind of system I build</text>
+  <path id="p1" d="M 775 120 L 775 175" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="4 5"><animate attributeName="stroke-dashoffset" values="18;0" dur="1.2s" repeatCount="indefinite"/></path>
+<path id="p2" d="M 775 225 L 775 280" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="4 5"><animate attributeName="stroke-dashoffset" values="18;0" dur="1.2s" repeatCount="indefinite"/></path>
+<path id="p3" d="M 850 200 C 890 200 890 95 925 95" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="4 5"><animate attributeName="stroke-dashoffset" values="18;0" dur="1.2s" repeatCount="indefinite"/></path>
+<path id="p4" d="M 850 305 C 890 305 890 200 925 200" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="4 5"><animate attributeName="stroke-dashoffset" values="18;0" dur="1.2s" repeatCount="indefinite"/></path>
+<path id="p5" d="M 1035 225 L 1035 280" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="4 5"><animate attributeName="stroke-dashoffset" values="18;0" dur="1.2s" repeatCount="indefinite"/></path>
+  <circle r="4" fill="#38BDF8" class="rm-hide">
+    <animateMotion dur="1.6s" begin="0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#p1"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.6s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+<circle r="4" fill="#38BDF8" class="rm-hide">
+    <animateMotion dur="1.6s" begin="0.8s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#p1"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.6s" begin="0.8s" repeatCount="indefinite"/>
+  </circle>
+<circle r="4" fill="#A78BFA" class="rm-hide">
+    <animateMotion dur="1.6s" begin="0.4s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#p2"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.6s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+<circle r="4" fill="#A78BFA" class="rm-hide">
+    <animateMotion dur="1.6s" begin="1.2s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#p2"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.6s" begin="1.2s" repeatCount="indefinite"/>
+  </circle>
+<circle r="4" fill="#34D399" class="rm-hide">
+    <animateMotion dur="2.0s" begin="0.2s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#p3"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.0s" begin="0.2s" repeatCount="indefinite"/>
+  </circle>
+<circle r="4" fill="#FBBF24" class="rm-hide">
+    <animateMotion dur="2.0s" begin="0.6s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#p4"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.0s" begin="0.6s" repeatCount="indefinite"/>
+  </circle>
+<circle r="4" fill="#FBBF24" class="rm-hide">
+    <animateMotion dur="2.0s" begin="1.6s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#p4"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.0s" begin="1.6s" repeatCount="indefinite"/>
+  </circle>
+<circle r="4" fill="#F472B6" class="rm-hide">
+    <animateMotion dur="1.4s" begin="0.9s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#p5"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.4s" begin="0.9s" repeatCount="indefinite"/>
+  </circle>
+  <g class="pop" style="animation-delay:0.2s">
+    <rect x="700" y="70" width="150" height="50" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="1.5"/>
+    <circle cx="716" cy="95.0" r="4.5" fill="#38BDF8"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.2s" repeatCount="indefinite"/></circle>
+    <text x="730" y="92.0" font-size="15" font-weight="600" fill="#E2E8F0">Web app</text>
+    <text class="mono" x="730" y="109.0" font-size="11.5" fill="#94A3B8">angular · react</text>
+  </g><g class="pop" style="animation-delay:0.4s">
+    <rect x="700" y="175" width="150" height="50" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="1.5"/>
+    <circle cx="716" cy="200.0" r="4.5" fill="#38BDF8"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <text x="730" y="197.0" font-size="15" font-weight="600" fill="#E2E8F0">Node API</text>
+    <text class="mono" x="730" y="214.0" font-size="11.5" fill="#94A3B8">typescript</text>
+  </g><g class="pop" style="animation-delay:0.6s">
+    <rect x="700" y="280" width="150" height="50" rx="10" fill="#0F172A" stroke="#A78BFA" stroke-opacity="0.75" stroke-width="1.5"/>
+    <circle cx="716" cy="305.0" r="4.5" fill="#A78BFA"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+    <text x="730" y="302.0" font-size="15" font-weight="600" fill="#E2E8F0">Service Bus</text>
+    <text class="mono" x="730" y="319.0" font-size="11.5" fill="#94A3B8">queues · topics</text>
+  </g><g class="pop" style="animation-delay:0.8s">
+    <rect x="925" y="70" width="220" height="50" rx="10" fill="#0F172A" stroke="#34D399" stroke-opacity="0.75" stroke-width="1.5"/>
+    <circle cx="941" cy="95.0" r="4.5" fill="#34D399"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <text x="955" y="92.0" font-size="15" font-weight="600" fill="#E2E8F0">Real-time chat</text>
+    <text class="mono" x="955" y="109.0" font-size="11.5" fill="#94A3B8">socket.io · redis</text>
+  </g><g class="pop" style="animation-delay:1.0s">
+    <rect x="925" y="175" width="220" height="50" rx="10" fill="#0F172A" stroke="#FBBF24" stroke-opacity="0.75" stroke-width="1.5"/>
+    <circle cx="941" cy="200.0" r="4.5" fill="#FBBF24"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="1.0s" repeatCount="indefinite"/></circle>
+    <text x="955" y="197.0" font-size="15" font-weight="600" fill="#E2E8F0">Workers</text>
+    <text class="mono" x="955" y="214.0" font-size="11.5" fill="#94A3B8">azure functions</text>
+  </g><g class="pop" style="animation-delay:1.2s">
+    <rect x="925" y="280" width="220" height="50" rx="10" fill="#0F172A" stroke="#F472B6" stroke-opacity="0.75" stroke-width="1.5"/>
+    <circle cx="941" cy="305.0" r="4.5" fill="#F472B6"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <text x="955" y="302.0" font-size="15" font-weight="600" fill="#E2E8F0">SMS · Email · Voice</text>
+    <text class="mono" x="955" y="319.0" font-size="11.5" fill="#94A3B8">twilio · sendgrid</text>
+  </g>
+
+</svg>
