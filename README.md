@@ -31,7 +31,7 @@
 
 <img src="assets/h-career.svg" width="100%" alt="Career" />
 
-<img src="assets/timeline.svg" width="100%" alt="Career: Pagoda Labs 2018 (social media dashboard), Neosoftware 2019 (national vehicle registration), Optimum Futurist 2021 (Marriage365, Gharko Kaam), CloudTech 2024 (led Athletic Earners), Proshore 2024 to now (backend lead on Upfront). Also project supervisor at Islington College." />
+<img src="assets/timeline.svg" width="100%" alt="Career: Pagoda Labs 2018 (social media dashboard), Neosoftware 2019 (national vehicle registration), Optimum Futurist 2021 (Marriage365, Gharko Kaam), CloudTech 2024 (led Athletic Earners), Proshore August 2024 to October 2026 (backend lead on Upfront). Also project supervisor at Islington College." />
 
 <br/>
 
